@@ -1,0 +1,6 @@
+interface:
+  display_name: "Company Due Diligence"
+  short_description: "Enterprise info, risk, credit-compliance workflow"
+  default_prompt: "Use $company-due-diligence to investigate a company with compliant public, commercial API, and authorized credit-report sources."
+policy:
+  allow_implicit_invocation: true
